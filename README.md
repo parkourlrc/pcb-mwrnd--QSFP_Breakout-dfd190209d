@@ -1,6 +1,4 @@
-**Work-In-Progress**: Design being tested. A second revision will be needed as the QSFP Cage Mounting pads are incorrect.
-
-![QSFP Footprint Footprint Error](img/QSFP_Footprint_Footprint_Error.jpg)
+**Work-In-Progress**: Design not yet fully tested.
 
 
 # QSFP Breakout
@@ -12,16 +10,20 @@
 Additional I2C circuitry is due to this being a stepping stone project for an [OpenCAPI](https://files.openpower.foundation/s/xSQPe6ypoakKQdq/download/25Gbps-spec-20171108.pdf) to **dual** QSFP design. OpenCAPI has only a single I2C interface.
 
 
+# Schematic
+
+![QSFP Breakout Schematic](img/QSFP_Breakout_Schematic.png)
+
+
 # PCB Layout
 
 ![QSFP Breakout PCB Layout](img/QSFP_Breakout_PCB_Layout.png)
 
 All differential signals are length-matched to within 1mm of a 25mm total length, both inter-pair and intra-pair.
 
+A second revision will be needed as the QSFP Cage Mounting pads are incorrect.
 
-# Schematic
-
-![QSFP Breakout Schematic](img/QSFP_Breakout_Schematic.png)
+![QSFP Footprint Footprint Error](img/QSFP_Footprint_Footprint_Error.jpg)
 
 
 # PCB Layer Stackup
